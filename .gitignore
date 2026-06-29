@@ -1,0 +1,13 @@
+# Entorno virtual de Python
+venv/
+
+# Dataset (pesado, y fotos con licencia ajena - se reproduce con descargar.py)
+dataset/
+dataset.zip
+
+# Ajustes del editor
+.idea/
+
+# Caché de Python
+__pycache__/
+*.pyc
